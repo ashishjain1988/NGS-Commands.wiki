@@ -34,11 +34,13 @@
      Step 3: Run the script on the PBS Cluster. (qsub PBS.cufflinks)
 
 **6. Merge all of your assemblies from cufflinks to create a single merged transcriptome file using cuffmerge.**
+
      Step 1: Copy the PBS.cuffmerge script to your current folder.
      Step 2: Update the paths of the files, folders and tools in both the scripts example Tophat Output path, Cufflinks Output path, PBS header, etc.
      Step 3: Run the script on the PBS Cluster. (qsub PBS.cuffmerge)
 
 **7. Differential expression analysis using cuffdiff.**
+
      Step 1: Copy the PBS.cuffdiff script to your current folder.     
      Step 2: Change the labels and the paths of the different bam files which are used for differential expression analysis.
      Step 3: Update the paths of the folders and tools in both the scripts example Cuffdiff Output path, Bam files path, PBS header, etc.
