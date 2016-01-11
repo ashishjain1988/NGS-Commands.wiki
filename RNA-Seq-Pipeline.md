@@ -15,6 +15,7 @@
 **Note:** The fastqc output will be stored in the same folder as the fastq files.
 
 **3. Trim the low-quality reads and adapters from the end of the reads. (Optional)**
+
      Step 1: Put the PBS.trimmometric and trimmometric.sh scripts under the same directory.
      Step 2: Update the paths of the folders and tools in both the scripts example fastq files path, Trimmometric Jar Path, PBS header, etc.
      Step 3: Run the script on the PBS Cluster. (qsub PBS.trimmometric) 
