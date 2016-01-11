@@ -19,7 +19,7 @@
      Step 2: Update the paths of the folders and tools in both the scripts example fastq files path, Trimmometric Jar Path, PBS header, etc.
      Step 3: Run the script on the PBS Cluster. (qsub PBS.trimmometric) 
 
-**Note:** Only use this tool is there are low quality reads or adapters attached at the end of the reads.
+**Note:** Only use this tool if there are low-quality reads or adapter content at the end of the reads.
 
 **4. Sequence alignment to the reference genome using tophat.**
 
